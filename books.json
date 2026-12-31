@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Python Basics",
+        "author": "John Smith",
+        "price": 450,
+        "quantity": 10
+    },
+    {
+        "id": 2,
+        "title": "Java Programming",
+        "author": "James",
+        "price": 500,
+        "quantity": 5
+    },
+    {
+        "id": 3,
+        "title": "Data Science",
+        "author": "David",
+        "price": 600,
+        "quantity": 8
+    }
+]
